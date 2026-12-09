@@ -1,1 +1,1 @@
-FROM eclipse-temurin:25-jdk-alpine
+FROM eclipse-temurin:25-jdk-resolute
